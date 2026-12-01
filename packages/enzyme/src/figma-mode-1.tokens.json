@@ -1,0 +1,31 @@
+{
+  "Color": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "srgb",
+      "components": [
+        1,
+        1,
+        1
+      ],
+      "alpha": 1
+    },
+    "$extensions": {
+      "com.figma.variableId": "2:3"
+    }
+  },
+  "Number": {
+    "$type": "number",
+    "$value": 0,
+    "$extensions": {
+      "com.figma.variableId": "2:4"
+    }
+  },
+  "String": {
+    "$type": "string",
+    "$value": "String value",
+    "$extensions": {
+      "com.figma.variableId": "2:5"
+    }
+  }
+}

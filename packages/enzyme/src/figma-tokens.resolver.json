@@ -1,0 +1,25 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/resolver.json",
+  "modifiers": {
+    "mode": {
+      "contexts": {
+        "Mode 1": [
+          {
+            "$ref": "figma-mode-1.tokens.json"
+          }
+        ],
+        "Mode 2": [
+          {
+            "$ref": "figma-mode-2.tokens.json"
+          }
+        ]
+      },
+      "default": "Mode 1"
+    }
+  },
+  "resolutionOrder": [
+    {
+      "$ref": "#/modifiers/mode"
+    }
+  ]
+}
